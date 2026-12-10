@@ -187,3 +187,58 @@ img,video{max-width:100%}
  .ticker{overflow:hidden!important}
  .price-card{box-shadow:0 15px 28px rgba(91,62,70,.15)}
 }
+
+/* V10 — precios promocionales en ARS, modalidades y FAQ. */
+.mobile-prices{display:none}
+.prices .section-title{margin-bottom:24px}
+.promo-heading{display:flex;align-items:center;justify-content:center;gap:12px;text-align:center;font-size:12px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:#865961;padding:13px 16px;background:#f0d9db;border:1px solid #e8cdd0;border-radius:7px;margin:0 auto 12px;max-width:530px}
+.promo-heading span{font-size:19px;line-height:1}
+.price-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.price-card{min-width:0;padding:clamp(20px,2.4vw,34px)}
+.pack-name{align-items:center;flex-wrap:wrap;line-height:1.4}
+.price-block{display:flex;flex-direction:column;align-items:flex-start;gap:4px;margin:13px 0 17px;min-height:128px}
+.old-price{font-size:17px;font-weight:500;color:#816b70;text-decoration-thickness:1.5px;text-decoration-color:#a67b82}
+.price-block .price{font-size:clamp(34px,3.7vw,56px);line-height:1.05;margin:1px 0;letter-spacing:-.035em;font-weight:600;white-space:nowrap;max-width:100%;font-variant-numeric:lining-nums tabular-nums}
+.price-block .price:not(.has-quote){font-size:29px;white-space:normal}
+.price-unit{font-size:12px;color:#6e5d60}
+.price-saving{font-size:12px;font-weight:700;color:#895763;margin-top:3px}
+.price-card ul{font-size:13px;line-height:1.65;margin:4px 0 22px;display:grid;align-content:start;gap:8px}
+.price-card li{display:flex;align-items:baseline;gap:9px}
+.price-card li:before{margin:0;flex-shrink:0}
+.price-card .btn{min-height:48px;margin-top:auto}
+.price-terms,.quote-status{text-align:center;font-size:12px;color:#756569;max-width:780px;margin:5px auto;line-height:1.6}
+.quote-status{font-size:11px;color:#806e71;min-height:18px}
+.quote-status a{text-decoration:underline;text-underline-offset:3px}
+.modalities{margin-top:68px;padding-top:48px;border-top:1px solid #e6d7d4;scroll-margin-top:90px}
+.modalities-intro{text-align:center;max-width:670px;margin:0 auto 30px}
+.modalities-intro h3,.faq h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(38px,4.5vw,62px);font-weight:500;letter-spacing:-.035em;line-height:1.05;margin:10px 0 13px}
+.modalities-intro h3 em,.faq h3 em{font-weight:400;color:#b78f93}
+.modalities-intro>p:last-child{color:#756569;font-size:15px}
+.modality-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.modality-card{min-width:0;display:flex;flex-direction:column;padding:clamp(22px,3.5vw,42px);border:1px solid #e9d9d7;border-radius:12px;background:#fff;box-shadow:0 8px 25px #67434c0b}
+.modality-icon{width:53px;height:53px;border-radius:50%;background:#f4e4e4;color:#a77580;display:grid;place-items:center;margin-bottom:19px}
+.modality-icon svg{width:32px;height:32px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.modality-card .eyebrow{margin-bottom:8px}
+.modality-card h4,.flexible-pack h4{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(29px,3vw,39px);font-weight:600;line-height:1.06;letter-spacing:-.02em;margin:0 0 13px}
+.modality-card>p:not(.eyebrow){font-size:14px;color:#756569}
+.modality-card ul{list-style:none;padding:0;margin:5px 0 24px;display:grid;gap:10px;font-size:14px;color:#65575a}
+.modality-card li{display:flex;gap:10px;align-items:baseline}
+.modality-card li::before{content:'✓';color:#a5777b;flex-shrink:0;font-weight:700}
+.modality-card .modality-foot{margin:auto 0 0;padding-top:18px;border-top:1px solid #ebdfdd;font-weight:600;color:#815d66!important}
+.flexible-pack{padding:30px 35px;margin-top:24px;background:#f0dfdf;border:1px solid #ead4d7;border-radius:12px;text-align:center}
+.flexible-pack .eyebrow{margin-bottom:8px}
+.flexible-pack>p:last-child{max-width:690px;margin:0 auto;color:#6d5a5e;font-size:14px}
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:45px;margin-top:65px;padding-top:42px;border-top:1px solid #e6d7d4}
+.faq-items{min-width:0}
+.faq details{border-bottom:1px solid #e4d5d3;padding:0}
+.faq details:first-child{border-top:1px solid #e4d5d3}
+.faq summary{display:flex;justify-content:space-between;align-items:center;gap:14px;list-style:none;cursor:pointer;padding:17px 0;font-weight:600;font-size:14px;min-height:48px;color:#5f4c51}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';font-size:23px;font-weight:400;color:#a5777b;flex-shrink:0;line-height:1}
+.faq details[open] summary::after{content:'−'}
+.faq details p{font-size:14px;color:#756569;margin:0 22px 18px 0;line-height:1.65}
+.faq summary:focus-visible{outline:2px solid #b77c86;outline-offset:3px}
+@media(max-width:1000px){.price-grid{gap:16px}.price-card{padding:20px}.price-block .price{font-size:clamp(30px,4vw,44px)}}
+@media(max-width:820px){.price-grid{grid-template-columns:1fr;gap:30px;max-width:540px;margin-inline:auto}.price-card{padding:28px;min-height:0}.price-block{min-height:0}.price-block .price{font-size:clamp(39px,8vw,56px)}.faq{grid-template-columns:1fr;gap:18px}.faq h3{margin-bottom:0}}
+@media(max-width:700px){.mobile-prices{display:inline-flex;align-items:center;min-height:44px;padding-inline:8px;font-size:12px;font-weight:700;margin-left:auto}.site-header .top-cta{min-height:44px;display:flex;align-items:center;gap:4px}.promo-heading{font-size:10px;letter-spacing:.09em;gap:7px;padding:12px 8px}.modality-grid{grid-template-columns:1fr;gap:16px}.modalities{margin-top:44px;padding-top:34px}.modality-card{padding:24px}.flexible-pack{padding:24px 18px;margin-top:16px}.faq{margin-top:42px;padding-top:32px}.price-card ul{font-size:14px}.price-terms{font-size:12px}}
+@media(max-width:360px){.price-card{padding:21px}.price-block .price{font-size:40px}.site-header{gap:6px}.mobile-prices{padding-inline:4px}.promo-heading{letter-spacing:.04em}}

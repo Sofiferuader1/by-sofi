@@ -1,5 +1,9 @@
-BY SOFI — Versión 5 (responsive)
+BY SOFI — Versión 10
 
-Correcciones de visualización en celulares y tablets: portada, fotografía, estadísticas, proyectos, servicios, botones y contacto.
+Actualización: precios promocionales en pesos argentinos, dos modalidades de trabajo, preguntas frecuentes y estadística +18 mil visualizaciones.
 
-Para actualizar GitHub: abrí tu repositorio by-sofi, subí el contenido de esta carpeta a la raíz y confirmá la sobrescritura de styles.css. Si los demás archivos no cambiaron, también podés subir únicamente styles.css para aplicar esta corrección.
+Para actualizar GitHub Pages: en el repositorio by-sofi, reemplazá index.html, styles.css y script.js en la raíz. Confirmá el commit. No hace falta volver a subir assets ni docs si ya están en el repositorio. El ZIP contiene todos los archivos por si necesitás la web completa.
+
+Los valores base están en los atributos data-usd de index.html: 55/85/125 originales y 45/70/110 promocionales. JavaScript utiliza la cotización de venta del dólar MEP de https://dolarapi.com/v1/dolares/bolsa. Si no puede obtenerla, muestra la última referencia válida guardada (hasta 7 días, con fecha) o invita a consultar el precio. No requiere claves API ni servidor propio.
+
+Para terminar la promoción: modificar los data-usd y retirar la leyenda promocional y los elementos de precio anterior/ahorro (ajustar también script.js). La promoción no tiene fecha automática de vencimiento porque no se indicó una.
